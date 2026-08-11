@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #83b324;
+    font-family: Arial;
+}
+
+button{
+    padding: 15px 35px;
+    font-size: 22px;
+    border: none;
+    border-radius: 12px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+.active{
+    background: #2ecc71;
+}
